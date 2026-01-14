@@ -15,7 +15,7 @@ response = requests.post(url, json=payload, stream=True)
 
 # Check the response status
 if response.status_code == 200:
-    print("Streaming response from Ollama:")
+    print("Streaming response from Oollama:")
     for line in response.iter_lines(decode_unicode=True):
         if line:  # Ignore empty lines
             try:
